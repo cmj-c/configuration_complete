@@ -1,0 +1,34 @@
+﻿08 Feb 2024 17:18:21 - Opening workspace 'C:\Users\Island\AppData\Local\Temp\DaVinci\Cfg-1165251\Workflow\1707383793951-0\Config\Developer\TC27x.dcf'...
+08 Feb 2024 17:18:24 - Loading file PlatformTypes_AR4.arxml (C:\Users\Island\AppData\Local\Temp\DaVinci\Cfg-1165251\Workflow\1707383793951-0\Config\AUTOSAR\PlatformTypes_AR4.arxml)
+08 Feb 2024 17:18:24 - Loading file BswM_swc.arxml (C:\Users\Island\AppData\Local\Temp\DaVinci\Cfg-1165251\Workflow\1707383793951-0\Config\ServiceComponents\BswM_swc.arxml)
+08 Feb 2024 17:18:24 - Loading file ComM_swc.arxml (C:\Users\Island\AppData\Local\Temp\DaVinci\Cfg-1165251\Workflow\1707383793951-0\Config\ServiceComponents\ComM_swc.arxml)
+08 Feb 2024 17:18:24 - Loading file Dcm_swc.arxml (C:\Users\Island\AppData\Local\Temp\DaVinci\Cfg-1165251\Workflow\1707383793951-0\Config\ServiceComponents\Dcm_swc.arxml)
+08 Feb 2024 17:18:24 - Loading file Dem_swc.arxml (C:\Users\Island\AppData\Local\Temp\DaVinci\Cfg-1165251\Workflow\1707383793951-0\Config\ServiceComponents\Dem_swc.arxml)
+08 Feb 2024 17:18:24 - Loading file Det_swc.arxml (C:\Users\Island\AppData\Local\Temp\DaVinci\Cfg-1165251\Workflow\1707383793951-0\Config\ServiceComponents\Det_swc.arxml)
+08 Feb 2024 17:18:24 - Loading file EcuM_swc.arxml (C:\Users\Island\AppData\Local\Temp\DaVinci\Cfg-1165251\Workflow\1707383793951-0\Config\ServiceComponents\EcuM_swc.arxml)
+08 Feb 2024 17:18:24 - Loading file IoHwAb_swc.arxml (C:\Users\Island\AppData\Local\Temp\DaVinci\Cfg-1165251\Workflow\1707383793951-0\Config\ServiceComponents\IoHwAb_swc.arxml)
+08 Feb 2024 17:18:24 - Loading file Os_swc.arxml (C:\Users\Island\AppData\Local\Temp\DaVinci\Cfg-1165251\Workflow\1707383793951-0\Config\ServiceComponents\Os_swc.arxml)
+08 Feb 2024 17:18:24 - Loading file Communication.arxml (C:\Users\Island\AppData\Local\Temp\DaVinci\Cfg-1165251\Workflow\1707383793951-0\Update\DevData\Communication.arxml)
+08 Feb 2024 17:18:25 - Loading file AppButtonCtrl.arxml (C:\Users\Island\AppData\Local\Temp\DaVinci\Cfg-1165251\Workflow\1707383793951-0\Config\Developer\AppButtonCtrl.arxml)
+08 Feb 2024 17:18:25 - Loading file AppComRx.arxml (C:\Users\Island\AppData\Local\Temp\DaVinci\Cfg-1165251\Workflow\1707383793951-0\Config\Developer\AppComRx.arxml)
+08 Feb 2024 17:18:25 - Loading file AppComTx.arxml (C:\Users\Island\AppData\Local\Temp\DaVinci\Cfg-1165251\Workflow\1707383793951-0\Config\Developer\AppComTx.arxml)
+08 Feb 2024 17:18:25 - Loading file AppCtrl.arxml (C:\Users\Island\AppData\Local\Temp\DaVinci\Cfg-1165251\Workflow\1707383793951-0\Config\Developer\AppCtrl.arxml)
+08 Feb 2024 17:18:25 - Loading file AppCtrl1_1.arxml (C:\Users\Island\AppData\Local\Temp\DaVinci\Cfg-1165251\Workflow\1707383793951-0\Config\Developer\AppCtrl1_1.arxml)
+08 Feb 2024 17:18:25 - Loading file AppCtrl2.arxml (C:\Users\Island\AppData\Local\Temp\DaVinci\Cfg-1165251\Workflow\1707383793951-0\Config\Developer\AppCtrl2.arxml)
+08 Feb 2024 17:18:25 - Loading file AppLedCtrl.arxml (C:\Users\Island\AppData\Local\Temp\DaVinci\Cfg-1165251\Workflow\1707383793951-0\Config\Developer\AppLedCtrl.arxml)
+08 Feb 2024 17:18:25 - Loading file AppWakeUpCtrl.arxml (C:\Users\Island\AppData\Local\Temp\DaVinci\Cfg-1165251\Workflow\1707383793951-0\Config\Developer\AppWakeUpCtrl.arxml)
+08 Feb 2024 17:18:25 - Loading file DataTypes.arxml (C:\Users\Island\AppData\Local\Temp\DaVinci\Cfg-1165251\Workflow\1707383793951-0\Config\Developer\DataTypes.arxml)
+08 Feb 2024 17:18:25 - Loading file IcuCdd.arxml (C:\Users\Island\AppData\Local\Temp\DaVinci\Cfg-1165251\Workflow\1707383793951-0\Config\Developer\IcuCdd.arxml)
+08 Feb 2024 17:18:25 - Loading file Packages.arxml (C:\Users\Island\AppData\Local\Temp\DaVinci\Cfg-1165251\Workflow\1707383793951-0\Config\Developer\Packages.arxml)
+08 Feb 2024 17:18:25 - Loading file PortInterfaces.arxml (C:\Users\Island\AppData\Local\Temp\DaVinci\Cfg-1165251\Workflow\1707383793951-0\Config\Developer\PortInterfaces.arxml)
+08 Feb 2024 17:18:25 - Loading file TC27x.arxml (C:\Users\Island\AppData\Local\Temp\DaVinci\Cfg-1165251\Workflow\1707383793951-0\Config\Developer\TC27x.arxml)
+08 Feb 2024 17:18:27 - Opened workspace 'C:\Users\Island\AppData\Local\Temp\DaVinci\Cfg-1165251\Workflow\1707383793951-0\Config\Developer\TC27x.dcf' successfully.
+08 Feb 2024 17:18:28 - Start import
+08 Feb 2024 17:18:28 - Importing file (C:\Users\Island\AppData\Local\Temp\DaVinci\Cfg-1165251\Workflow\1707383793951-0\Config\System\SystemExtract.arxml).
+08 Feb 2024 17:18:28 - Merging imported data
+08 Feb 2024 17:18:29 - Finished import
+08 Feb 2024 17:18:29 - Saving workspace 'C:\Users\Island\AppData\Local\Temp\DaVinci\Cfg-1165251\Workflow\1707383793951-0\Config\Developer\TC27x.dcf'...
+08 Feb 2024 17:18:29 - Saving file DataTypes.arxml (C:\Users\Island\AppData\Local\Temp\DaVinci\Cfg-1165251\Workflow\1707383793951-0\Config\Developer\DataTypes.arxml)
+08 Feb 2024 17:18:29 - Saved workspace 'C:\Users\Island\AppData\Local\Temp\DaVinci\Cfg-1165251\Workflow\1707383793951-0\Config\Developer\TC27x.dcf' successfully.
+08 Feb 2024 17:18:29 - Closing workspace 'C:\Users\Island\AppData\Local\Temp\DaVinci\Cfg-1165251\Workflow\1707383793951-0\Config\Developer\TC27x.dcf'...
+08 Feb 2024 17:18:29 - Closed workspace 'C:\Users\Island\AppData\Local\Temp\DaVinci\Cfg-1165251\Workflow\1707383793951-0\Config\Developer\TC27x.dcf' successfully.

@@ -1,0 +1,34 @@
+﻿25 Jan 2026 14:58:24 - Opening workspace 'C:\Users\lenove\AppData\Local\Temp\DaVinci\Cfg-0098375\Workflow\1769324173412-0\Config\Developer\TC27x.dcf'...
+25 Jan 2026 14:58:26 - Loading file PlatformTypes_AR4.arxml (C:\Users\lenove\AppData\Local\Temp\DaVinci\Cfg-0098375\Workflow\1769324173412-0\Config\AUTOSAR\PlatformTypes_AR4.arxml)
+25 Jan 2026 14:58:26 - Loading file BswM_swc.arxml (C:\Users\lenove\AppData\Local\Temp\DaVinci\Cfg-0098375\Workflow\1769324173412-0\Config\ServiceComponents\BswM_swc.arxml)
+25 Jan 2026 14:58:26 - Loading file ComM_swc.arxml (C:\Users\lenove\AppData\Local\Temp\DaVinci\Cfg-0098375\Workflow\1769324173412-0\Config\ServiceComponents\ComM_swc.arxml)
+25 Jan 2026 14:58:26 - Loading file Dcm_swc.arxml (C:\Users\lenove\AppData\Local\Temp\DaVinci\Cfg-0098375\Workflow\1769324173412-0\Config\ServiceComponents\Dcm_swc.arxml)
+25 Jan 2026 14:58:26 - Loading file Dem_swc.arxml (C:\Users\lenove\AppData\Local\Temp\DaVinci\Cfg-0098375\Workflow\1769324173412-0\Config\ServiceComponents\Dem_swc.arxml)
+25 Jan 2026 14:58:26 - Loading file Det_swc.arxml (C:\Users\lenove\AppData\Local\Temp\DaVinci\Cfg-0098375\Workflow\1769324173412-0\Config\ServiceComponents\Det_swc.arxml)
+25 Jan 2026 14:58:26 - Loading file EcuM_swc.arxml (C:\Users\lenove\AppData\Local\Temp\DaVinci\Cfg-0098375\Workflow\1769324173412-0\Config\ServiceComponents\EcuM_swc.arxml)
+25 Jan 2026 14:58:26 - Loading file IoHwAb_swc.arxml (C:\Users\lenove\AppData\Local\Temp\DaVinci\Cfg-0098375\Workflow\1769324173412-0\Config\ServiceComponents\IoHwAb_swc.arxml)
+25 Jan 2026 14:58:26 - Loading file Os_swc.arxml (C:\Users\lenove\AppData\Local\Temp\DaVinci\Cfg-0098375\Workflow\1769324173412-0\Config\ServiceComponents\Os_swc.arxml)
+25 Jan 2026 14:58:26 - Loading file Communication.arxml (C:\Users\lenove\AppData\Local\Temp\DaVinci\Cfg-0098375\Workflow\1769324173412-0\Update\DevData\Communication.arxml)
+25 Jan 2026 14:58:27 - Loading file AppButtonCtrl.arxml (C:\Users\lenove\AppData\Local\Temp\DaVinci\Cfg-0098375\Workflow\1769324173412-0\Config\Developer\AppButtonCtrl.arxml)
+25 Jan 2026 14:58:27 - Loading file AppComRx.arxml (C:\Users\lenove\AppData\Local\Temp\DaVinci\Cfg-0098375\Workflow\1769324173412-0\Config\Developer\AppComRx.arxml)
+25 Jan 2026 14:58:27 - Loading file AppComTx.arxml (C:\Users\lenove\AppData\Local\Temp\DaVinci\Cfg-0098375\Workflow\1769324173412-0\Config\Developer\AppComTx.arxml)
+25 Jan 2026 14:58:27 - Loading file AppCtrl.arxml (C:\Users\lenove\AppData\Local\Temp\DaVinci\Cfg-0098375\Workflow\1769324173412-0\Config\Developer\AppCtrl.arxml)
+25 Jan 2026 14:58:27 - Loading file AppCtrl1_1.arxml (C:\Users\lenove\AppData\Local\Temp\DaVinci\Cfg-0098375\Workflow\1769324173412-0\Config\Developer\AppCtrl1_1.arxml)
+25 Jan 2026 14:58:27 - Loading file AppCtrl2.arxml (C:\Users\lenove\AppData\Local\Temp\DaVinci\Cfg-0098375\Workflow\1769324173412-0\Config\Developer\AppCtrl2.arxml)
+25 Jan 2026 14:58:27 - Loading file AppLedCtrl.arxml (C:\Users\lenove\AppData\Local\Temp\DaVinci\Cfg-0098375\Workflow\1769324173412-0\Config\Developer\AppLedCtrl.arxml)
+25 Jan 2026 14:58:27 - Loading file AppWakeUpCtrl.arxml (C:\Users\lenove\AppData\Local\Temp\DaVinci\Cfg-0098375\Workflow\1769324173412-0\Config\Developer\AppWakeUpCtrl.arxml)
+25 Jan 2026 14:58:27 - Loading file DataTypes.arxml (C:\Users\lenove\AppData\Local\Temp\DaVinci\Cfg-0098375\Workflow\1769324173412-0\Config\Developer\DataTypes.arxml)
+25 Jan 2026 14:58:27 - Loading file IcuCdd.arxml (C:\Users\lenove\AppData\Local\Temp\DaVinci\Cfg-0098375\Workflow\1769324173412-0\Config\Developer\IcuCdd.arxml)
+25 Jan 2026 14:58:27 - Loading file Packages.arxml (C:\Users\lenove\AppData\Local\Temp\DaVinci\Cfg-0098375\Workflow\1769324173412-0\Config\Developer\Packages.arxml)
+25 Jan 2026 14:58:27 - Loading file PortInterfaces.arxml (C:\Users\lenove\AppData\Local\Temp\DaVinci\Cfg-0098375\Workflow\1769324173412-0\Config\Developer\PortInterfaces.arxml)
+25 Jan 2026 14:58:27 - Loading file TC27x.arxml (C:\Users\lenove\AppData\Local\Temp\DaVinci\Cfg-0098375\Workflow\1769324173412-0\Config\Developer\TC27x.arxml)
+25 Jan 2026 14:58:29 - Opened workspace 'C:\Users\lenove\AppData\Local\Temp\DaVinci\Cfg-0098375\Workflow\1769324173412-0\Config\Developer\TC27x.dcf' successfully.
+25 Jan 2026 14:58:30 - Start import
+25 Jan 2026 14:58:30 - Importing file (C:\Users\lenove\AppData\Local\Temp\DaVinci\Cfg-0098375\Workflow\1769324173412-0\Config\System\SystemExtract.arxml).
+25 Jan 2026 14:58:31 - Merging imported data
+25 Jan 2026 14:58:31 - Finished import
+25 Jan 2026 14:58:31 - Saving workspace 'C:\Users\lenove\AppData\Local\Temp\DaVinci\Cfg-0098375\Workflow\1769324173412-0\Config\Developer\TC27x.dcf'...
+25 Jan 2026 14:58:31 - Saving file DataTypes.arxml (C:\Users\lenove\AppData\Local\Temp\DaVinci\Cfg-0098375\Workflow\1769324173412-0\Config\Developer\DataTypes.arxml)
+25 Jan 2026 14:58:31 - Saved workspace 'C:\Users\lenove\AppData\Local\Temp\DaVinci\Cfg-0098375\Workflow\1769324173412-0\Config\Developer\TC27x.dcf' successfully.
+25 Jan 2026 14:58:32 - Closing workspace 'C:\Users\lenove\AppData\Local\Temp\DaVinci\Cfg-0098375\Workflow\1769324173412-0\Config\Developer\TC27x.dcf'...
+25 Jan 2026 14:58:32 - Closed workspace 'C:\Users\lenove\AppData\Local\Temp\DaVinci\Cfg-0098375\Workflow\1769324173412-0\Config\Developer\TC27x.dcf' successfully.

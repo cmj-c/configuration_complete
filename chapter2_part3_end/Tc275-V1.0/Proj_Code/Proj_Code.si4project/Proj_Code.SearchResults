@@ -1,0 +1,5 @@
+---- CanIfConf_CanIfTxPduCfg_SupA_Function_1_oDBCNet... Matches (2 in 2 files) ----
+CanIf_Cfg.h (_01_BSW\Gen\GenData) line 269 : 
+#define CanIfConf_CanIfTxPduCfg_SupA_Function_1_oDBCNetWork_7707e452_Tx                             3u
+PduR_Lcfg.c (_01_BSW\Gen\GenData) line 217 : 
+  { /*     2 */       CanIfConf_CanIfTxPduCfg_SupA_Function_1_oDBCNetWork_7707e452_Tx, PDUR_TX_DIRECTIONOFRMGDESTROM,       0u, PDUR_IMMEDIATE_PDURDESTPDUPROCESSINGOFRMGDESTROM,           0u },  /* [Globale PduRDestPdu: SupA_Function_1_oDBCNetWork_10b79eb2_Tx]     */  /* [/ActiveEcuC/EcuC/EcucPduCollection/SupA_Function_1_oDBCNetWork_10b79eb2_Tx, /ActiveEcuC/PduR/CanIf] */

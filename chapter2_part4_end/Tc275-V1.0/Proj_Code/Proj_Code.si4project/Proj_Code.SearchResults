@@ -1,0 +1,20 @@
+---- PduR_CanIfRxIndication Matches (8 in 4 files) ----
+CanIf_Cfg.h (_01_BSW\Gen\GenData) line 253 : 
+/* Assigned to: PduR_CanIfRxIndication*/
+CanIf_Lcfg.c (_01_BSW\Gen\GenData) line 246 : 
+  { /*     3 */  { (CanIf_SimpleRxIndicationFctType)PduR_CanIfRxIndication }, CanIf_AdvancedRxIndicationLayout  /* PRQA S 0313 */ /* MD_CanIf_Rule11.1 */ }   /* [PduR_CanIfRxIndication] */
+CanIf_Lcfg.c (_01_BSW\Gen\GenData) line 277 : 
+  { /*     3 */    0x0403u  /* SupC_Function_2_oDBCNetWork_e1b16d9f_Rx, 2.0- or FD-PDU */    ,   0x07FFu  /* SupC_Function_2_oDBCNetWork_e1b16d9f_Rx */    , PduRConf_PduRSrcPdu_PduRSrcPdu_755dbb0e        , FALSE       ,                     3u  /* PduR_CanIfRxIndication */,       8u  /* DLC-Check is enabled */ },  /* [PDU: SupC_Function_2_oDBCNetWork_e1b16d9f_Rx, CanId: 0x403]     */  /* [CanIfConf_CanIfRxPduCfg_SupC_Function_2_oDBCNetWork_e1b16d9f_Rx] */
+  { /*     4 */    0x0402u  /* SupC_Function_1_oDBCNetWork_51474a89_Rx, 2.0- or FD-PDU */    ,   0x07FFu  /* SupC_Function_1_oDBCNetWork_51474a89_Rx */    , PduRConf_PduRSrcPdu_PduRSrcPdu_10b1802d        , FALSE       ,                     3u  /* PduR_CanIfRxIndication */,       8u  /* DLC-Check is enabled */ },  /* [PDU: SupC_Function_1_oDBCNetWork_51474a89_Rx, CanId: 0x402]     */  /* [CanIfConf_CanIfRxPduCfg_SupC_Function_1_oDBCNetWork_51474a89_Rx] */
+  { /*     5 */    0x0401u  /* SupB_Button_Control_oDBCNetWork_b59ad01b_Rx, 2.0- or FD-PDU */,   0x07FFu  /* SupB_Button_Control_oDBCNetWork_b59ad01b_Rx */, PduRConf_PduRSrcPdu_PduRSrcPdu_f8af96ce        , FALSE       ,                     3u  /* PduR_CanIfRxIndication */,       8u  /* DLC-Check is enabled */ },  /* [PDU: SupB_Button_Control_oDBCNetWork_b59ad01b_Rx, CanId: 0x401] */  /* [CanIfConf_CanIfRxPduCfg_SupB_Button_Control_oDBCNetWork_b59ad01b_Rx] */
+  { /*     6 */    0x0400u  /* SupB_Led_Control_oDBCNetWork_aacf6ceb_Rx, 2.0- or FD-PDU */   ,   0x07FFu  /* SupB_Led_Control_oDBCNetWork_aacf6ceb_Rx */   , PduRConf_PduRSrcPdu_PduRSrcPdu_495de942        , FALSE       ,                     3u  /* PduR_CanIfRxIndication */,       8u  /* DLC-Check is enabled */ }   /* [PDU: SupB_Led_Control_oDBCNetWork_aacf6ceb_Rx, CanId: 0x400]    */  /* [CanIfConf_CanIfRxPduCfg_SupB_Led_Control_oDBCNetWork_aacf6ceb_Rx] */
+PduR_CanIf.h (_01_BSW\Gen\GenData) line 65 : 
+ * PduR_CanIfRxIndication
+PduR_CanIf.h (_01_BSW\Gen\GenData) line 76 : 
+ *           PduR_CanIfRxIndication calls for the same CanIfRxPduId.
+PduR_CanIf.h (_01_BSW\Gen\GenData) line 81 : 
+FUNC(void, PDUR_CODE) PduR_CanIfRxIndication(PduIdType RxPduId, P2CONST(PduInfoType, AUTOMATIC, PDUR_APPL_DATA) info);
+PduR_Lcfg.c (_01_BSW\Gen\GenData) line 475 : 
+ * PduR_CanIfRxIndication
+PduR_Lcfg.c (_01_BSW\Gen\GenData) line 482 : 
+FUNC(void, PDUR_CODE) PduR_CanIfRxIndication(PduIdType RxPduId, P2CONST(PduInfoType, AUTOMATIC, PDUR_APPL_DATA) info) /* COV_PDUR_WRAPPER_FUNC */
